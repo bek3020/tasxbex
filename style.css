@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0;
+    width: 100%;
+}
+
+#wropper {
+    height: 100vh;
+    background-color: black;
+}
+
+
+
+.imegs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    width: 400px;
+    height: 600px;
+    position: relative;
+}
+
+.imegs img {
+    width: 100%;
+    height: 100%;
+}
+
+
+.box {
+    position: absolute;
+    background-color: aliceblue;
+    width: 197px;
+    height: 70px;
+    top: 197px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding: 10px;
+    left: 103px;
+    cursor: pointer;
+}
+
+#title {
+    font-family: 'digital';
+    font-size: 60px;
+    color: black;
+}
+
+#btn3 {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    border-radius: 50%;
+    font-size: 30px;
+    cursor: pointer;
+    position: absolute;
+    top: 340px;
+    left: 160px;
+    transition: transform 0.1s ease;
+    font-size: 50px;
+}
+
+#btn3:hover {
+    transform: scale(0.9);
+}
+
+.color-box {
+    display: none;
+    /* Dastlab yashirin */
+    margin: 15px;
+    padding: 10px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    gap: 10px;
+    width: 215px;
+}
+
+.color-option {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.color-option:hover {
+    transform: scale(1.2);
+}
+
+.color-box.show {
+    display: flex;
+    /* ko‘rinadigan holat */
+}
+
+@font-face {
+    font-family: 'digital';
+    src: url('fonts/digital_7/digital-7\ \(italic\).ttf') format('truetype');
+}
+
+.digital {
+    font-family: 'Digital7', monospace;
+    font-size: 100px;
+    color: black;
+}
